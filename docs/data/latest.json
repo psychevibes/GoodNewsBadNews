@@ -1,58 +1,66 @@
 {
-  "generated_at": "2026-12-17T23:47:17.969087+00:00",
+  "generated_at": "2026-12-18T04:07:14.303630+00:00",
   "window_hours": 24,
   "totals": {
-    "positive": 888,
-    "neutral": 350,
-    "negative": 1006
+    "positive": 889,
+    "neutral": 336,
+    "negative": 1039
   },
   "by_publication": [
     {
       "source": "Independent",
-      "positive": 113,
-      "neutral": 62,
+      "positive": 112,
+      "neutral": 58,
       "negative": 160,
-      "count": 335,
+      "count": 330,
       "region": "Europe"
     },
     {
       "source": "The Hindu",
-      "positive": 69,
-      "neutral": 49,
-      "negative": 60,
-      "count": 178,
-      "region": "North America"
+      "positive": 74,
+      "neutral": 52,
+      "negative": 71,
+      "count": 197,
+      "region": "Asia-Pacific"
     },
     {
       "source": "Times of India",
-      "positive": 57,
+      "positive": 63,
       "neutral": 17,
-      "negative": 62,
-      "count": 136,
+      "negative": 71,
+      "count": 151,
+      "region": "Asia-Pacific"
+    },
+    {
+      "source": "Channel News Asia",
+      "positive": 37,
+      "neutral": 27,
+      "negative": 34,
+      "count": 98,
       "region": "Asia-Pacific"
     },
     {
       "source": "Fox News",
       "positive": 41,
-      "neutral": 12,
-      "negative": 42,
-      "count": 95,
+      "neutral": 11,
+      "negative": 45,
+      "count": 97,
       "region": "North America"
     },
     {
-      "source": "Al Jazeera English",
-      "positive": 23,
-      "neutral": 13,
-      "negative": 56,
-      "count": 92,
-      "region": "Africa"
+      "source": "Australian Broadcasting Corporation",
+      "positive": 29,
+      "neutral": 5,
+      "negative": 59,
+      "count": 93,
+      "region": "Asia-Pacific"
     },
     {
       "source": "South China Morning Post",
-      "positive": 38,
+      "positive": 39,
       "neutral": 3,
       "negative": 50,
-      "count": 91,
+      "count": 92,
       "region": "Asia-Pacific"
     },
     {
@@ -64,59 +72,51 @@
       "region": "Europe"
     },
     {
-      "source": "Channel News Asia",
-      "positive": 33,
-      "neutral": 27,
-      "negative": 28,
-      "count": 88,
-      "region": "Asia-Pacific"
-    },
-    {
       "source": "CBS News",
-      "positive": 32,
-      "neutral": 13,
-      "negative": 43,
+      "positive": 34,
+      "neutral": 10,
+      "negative": 44,
       "count": 88,
       "region": "North America"
     },
     {
-      "source": "Australian Broadcasting Corporation",
-      "positive": 29,
-      "neutral": 6,
-      "negative": 51,
-      "count": 86,
-      "region": "Asia-Pacific"
+      "source": "Al Jazeera English",
+      "positive": 23,
+      "neutral": 12,
+      "negative": 52,
+      "count": 87,
+      "region": "Africa"
     },
     {
       "source": "BBC News",
-      "positive": 28,
+      "positive": 24,
       "neutral": 14,
       "negative": 42,
-      "count": 84,
+      "count": 80,
       "region": "Europe"
     },
     {
       "source": "Bloomberg",
-      "positive": 38,
-      "neutral": 11,
+      "positive": 43,
+      "neutral": 10,
       "negative": 24,
-      "count": 73,
+      "count": 77,
       "region": "Asia-Pacific"
     },
     {
       "source": "The Guardian",
-      "positive": 23,
-      "neutral": 3,
-      "negative": 42,
-      "count": 68,
-      "region": "North America"
+      "positive": 22,
+      "neutral": 2,
+      "negative": 48,
+      "count": 72,
+      "region": "Asia-Pacific"
     },
     {
       "source": "BBC Sport",
-      "positive": 28,
-      "neutral": 13,
+      "positive": 26,
+      "neutral": 12,
       "negative": 20,
-      "count": 61,
+      "count": 58,
       "region": "Europe"
     },
     {
@@ -125,39 +125,31 @@
       "neutral": 6,
       "negative": 33,
       "count": 57,
-      "region": "North America"
-    },
-    {
-      "source": "CNBC",
-      "positive": 26,
-      "neutral": 8,
-      "negative": 19,
-      "count": 53,
-      "region": "Asia-Pacific"
-    },
-    {
-      "source": "Sky Sports",
-      "positive": 21,
-      "neutral": 10,
-      "negative": 16,
-      "count": 47,
       "region": "Europe"
     },
     {
       "source": "Mashable",
-      "positive": 31,
-      "neutral": 8,
-      "negative": 8,
-      "count": 47,
-      "region": "Global"
+      "positive": 32,
+      "neutral": 10,
+      "negative": 9,
+      "count": 51,
+      "region": "North America"
     },
     {
-      "source": "AllAfrica",
-      "positive": 21,
-      "neutral": 5,
-      "negative": 20,
-      "count": 46,
+      "source": "Sky Sports",
+      "positive": 22,
+      "neutral": 10,
+      "negative": 17,
+      "count": 49,
       "region": "North America"
+    },
+    {
+      "source": "CNBC",
+      "positive": 23,
+      "neutral": 8,
+      "negative": 17,
+      "count": 48,
+      "region": "Asia-Pacific"
     },
     {
       "source": "Middle East Eye",
@@ -168,92 +160,92 @@
       "region": "Middle East"
     },
     {
+      "source": "AllAfrica",
+      "positive": 17,
+      "neutral": 5,
+      "negative": 19,
+      "count": 41,
+      "region": "North America"
+    },
+    {
       "source": "NBC News",
       "positive": 13,
-      "neutral": 2,
-      "negative": 18,
-      "count": 33,
-      "region": "North America"
-    },
-    {
-      "source": "Straits Times",
-      "positive": 11,
-      "neutral": 3,
-      "negative": 18,
-      "count": 32,
-      "region": "North America"
-    },
-    {
-      "source": "ABC News",
-      "positive": 11,
-      "neutral": 9,
-      "negative": 11,
-      "count": 31,
+      "neutral": 5,
+      "negative": 20,
+      "count": 38,
       "region": "North America"
     },
     {
       "source": "Irish Times",
-      "positive": 2,
+      "positive": 3,
       "neutral": 3,
       "negative": 25,
-      "count": 30,
-      "region": "Global"
+      "count": 31,
+      "region": "North America"
     },
     {
-      "source": "Deutsche Welle",
-      "positive": 14,
-      "neutral": 2,
-      "negative": 12,
-      "count": 28,
+      "source": "ABC News",
+      "positive": 9,
+      "neutral": 8,
+      "negative": 14,
+      "count": 31,
       "region": "North America"
     },
     {
       "source": "Financial Times",
-      "positive": 8,
+      "positive": 9,
       "neutral": 10,
       "negative": 8,
+      "count": 27,
+      "region": "Asia-Pacific"
+    },
+    {
+      "source": "Straits Times",
+      "positive": 11,
+      "neutral": 0,
+      "negative": 15,
       "count": 26,
-      "region": "North America"
+      "region": "Asia-Pacific"
+    },
+    {
+      "source": "Deutsche Welle",
+      "positive": 13,
+      "neutral": 2,
+      "negative": 11,
+      "count": 26,
+      "region": "Asia-Pacific"
     },
     {
       "source": "New York Times",
       "positive": 9,
-      "neutral": 3,
-      "negative": 11,
+      "neutral": 2,
+      "negative": 12,
       "count": 23,
-      "region": "Middle East"
+      "region": "Africa"
     },
     {
-      "source": "Engadget",
-      "positive": 9,
-      "neutral": 7,
-      "negative": 6,
-      "count": 22,
+      "source": "The Verge",
+      "positive": 18,
+      "neutral": 2,
+      "negative": 3,
+      "count": 23,
       "region": "North America"
     },
     {
       "source": "MarketWatch",
-      "positive": 13,
+      "positive": 14,
       "neutral": 2,
       "negative": 6,
-      "count": 21,
-      "region": "North America"
+      "count": 22,
+      "region": "Asia-Pacific"
     },
     {
-      "source": "The Verge",
-      "positive": 16,
-      "neutral": 2,
-      "negative": 3,
-      "count": 21,
-      "region": "North America"
-    },
-    {
-      "source": "News24 South Africa",
-      "positive": 7,
-      "neutral": 4,
-      "negative": 10,
-      "count": 21,
-      "region": "North America"
+      "source": "Engadget",
+      "positive": 6,
+      "neutral": 7,
+      "negative": 7,
+      "count": 20,
+      "region": "Global"
     },
     {
       "source": "Wired",
@@ -264,19 +256,19 @@
       "region": "Global"
     },
     {
-      "source": "Sputnik News",
-      "positive": 6,
-      "neutral": 3,
-      "negative": 9,
-      "count": 18,
-      "region": "Europe"
-    },
-    {
       "source": "NPR",
       "positive": 10,
       "neutral": 3,
       "negative": 5,
       "count": 18,
+      "region": "Europe"
+    },
+    {
+      "source": "Sputnik News",
+      "positive": 6,
+      "neutral": 2,
+      "negative": 7,
+      "count": 15,
       "region": "Europe"
     },
     {
@@ -289,18 +281,10 @@
     },
     {
       "source": "RT News",
-      "positive": 3,
-      "neutral": 1,
-      "negative": 7,
-      "count": 11,
-      "region": "North America"
-    },
-    {
-      "source": "Washington Post",
       "positive": 2,
-      "neutral": 0,
-      "negative": 5,
-      "count": 7,
+      "neutral": 1,
+      "negative": 8,
+      "count": 11,
       "region": "North America"
     },
     {
@@ -314,10 +298,18 @@
     {
       "source": "Sky News",
       "positive": 2,
-      "neutral": 1,
-      "negative": 2,
+      "neutral": 0,
+      "negative": 3,
       "count": 5,
-      "region": "Middle East"
+      "region": "Europe"
+    },
+    {
+      "source": "Washington Post",
+      "positive": 2,
+      "neutral": 0,
+      "negative": 3,
+      "count": 5,
+      "region": "North America"
     },
     {
       "source": "Buenos Aires Herald",
@@ -326,136 +318,144 @@
       "negative": 1,
       "count": 5,
       "region": "South America"
+    },
+    {
+      "source": "News24 South Africa",
+      "positive": 0,
+      "neutral": 2,
+      "negative": 3,
+      "count": 5,
+      "region": "North America"
     }
   ],
   "by_region": [
     {
       "region": "North America",
-      "positive": 363,
-      "neutral": 136,
-      "negative": 379,
-      "count": 878
+      "positive": 372,
+      "neutral": 126,
+      "negative": 402,
+      "count": 900
     },
     {
       "region": "Europe",
-      "positive": 216,
-      "neutral": 87,
-      "negative": 246,
-      "count": 549
+      "positive": 208,
+      "neutral": 86,
+      "negative": 243,
+      "count": 537
     },
     {
       "region": "Asia-Pacific",
-      "positive": 173,
-      "neutral": 77,
-      "negative": 217,
-      "count": 467
+      "positive": 175,
+      "neutral": 75,
+      "negative": 235,
+      "count": 485
     },
     {
       "region": "Global",
-      "positive": 73,
-      "neutral": 29,
-      "negative": 50,
-      "count": 152
+      "positive": 78,
+      "neutral": 30,
+      "negative": 53,
+      "count": 161
     },
     {
       "region": "Middle East",
-      "positive": 35,
+      "positive": 33,
       "neutral": 9,
-      "negative": 77,
-      "count": 121
+      "negative": 73,
+      "count": 115
     },
     {
       "region": "Africa",
-      "positive": 23,
-      "neutral": 6,
-      "negative": 29,
-      "count": 58
+      "positive": 15,
+      "neutral": 4,
+      "negative": 26,
+      "count": 45
     },
     {
       "region": "South America",
-      "positive": 5,
+      "positive": 8,
       "neutral": 6,
-      "negative": 8,
-      "count": 19
+      "negative": 7,
+      "count": 21
     }
   ],
   "by_topic": [
     {
       "topic": "Tech",
-      "positive": 217,
-      "neutral": 81,
-      "negative": 309,
-      "count": 607
+      "positive": 219,
+      "neutral": 76,
+      "negative": 328,
+      "count": 623
     },
     {
       "topic": "Politics",
-      "positive": 214,
-      "neutral": 92,
-      "negative": 232,
-      "count": 538
+      "positive": 215,
+      "neutral": 90,
+      "negative": 243,
+      "count": 548
     },
     {
       "topic": "Other",
-      "positive": 118,
-      "neutral": 62,
-      "negative": 117,
-      "count": 297
+      "positive": 125,
+      "neutral": 57,
+      "negative": 119,
+      "count": 301
     },
     {
       "topic": "World",
-      "positive": 88,
-      "neutral": 20,
-      "negative": 143,
-      "count": 251
+      "positive": 80,
+      "neutral": 17,
+      "negative": 133,
+      "count": 230
     },
     {
       "topic": "Business",
-      "positive": 79,
+      "positive": 83,
       "neutral": 27,
-      "negative": 56,
-      "count": 162
+      "negative": 54,
+      "count": 164
     },
     {
       "topic": "Sports",
-      "positive": 73,
-      "neutral": 36,
-      "negative": 40,
-      "count": 149
+      "positive": 68,
+      "neutral": 34,
+      "negative": 46,
+      "count": 148
     },
     {
       "topic": "Entertainment",
       "positive": 38,
-      "neutral": 13,
-      "negative": 30,
-      "count": 81
+      "neutral": 14,
+      "negative": 32,
+      "count": 84
     },
     {
       "topic": "Health",
-      "positive": 19,
+      "positive": 18,
       "neutral": 5,
       "negative": 38,
-      "count": 62
+      "count": 61
     },
     {
       "topic": "Local",
       "positive": 19,
       "neutral": 2,
-      "negative": 18,
-      "count": 39
-    },
-    {
-      "topic": "Science",
-      "positive": 12,
-      "neutral": 6,
-      "negative": 12,
-      "count": 30
+      "negative": 19,
+      "count": 40
     },
     {
       "topic": "Regional",
       "positive": 11,
+      "neutral": 8,
+      "negative": 17,
+      "count": 36
+    },
+    {
+      "topic": "Science",
+      "positive": 13,
       "neutral": 6,
-      "negative": 11,
-      "count": 28
+      "negative": 10,
+      "count": 29
     }
   ],
   "sample_headlines": [
@@ -484,12 +484,492 @@
       "sentiment": "negative"
     },
     {
+      "title": "Diplomacy \u2018not a luxury\u2019 for S\u2019pore, 2027 to be busier year to strengthen ties with others: PM Wong",
+      "url": "https://www.straitstimes.com/singapore/politics/diplomacy-not-a-luxury-for-spore-2027-to-be-busier-year-to-strengthen-ties-with-others-pm-wong",
+      "source": "Straits Times",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T12:01:00+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Singapore still has 'considerable goodwill and trust' amid Megaspeed saga: PM Wong",
+      "url": "https://www.channelnewsasia.com/singapore/pm-wong-canada-megaspeed-goodwill-trust-6724561",
+      "source": "Channel News Asia",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T12:00:19+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "S\u2019pore takes reputation as trusted place for doing business seriously, PM Wong says amid Megaspeed probe",
+      "url": "https://www.straitstimes.com/singapore/politics/spore-takes-its-reputation-as-a-trusted-place-for-doing-business-seriously-pm-wong-says-amid",
+      "source": "Straits Times",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T12:00:00+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Australia's Bondi inquiry says attack may not have been preventable",
+      "url": "https://www.channelnewsasia.com/world/australia-bondi-beach-shooting-inquiry-preventable-6724791",
+      "source": "Channel News Asia",
+      "region": "North America",
+      "published": "2026-12-18T11:56:16+08:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Driver in Tampines chain collision that killed 2 forfeits car",
+      "url": "https://www.channelnewsasia.com/singapore/driver-in-tampines-chain-collision-killed-2-forfeits-car-6724486",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T11:52:10+08:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Personal data of about 38,000 Drinkies.sg customers possibly exposed after data breach",
+      "url": "https://www.straitstimes.com/singapore/personal-data-of-about-38000-drinkies-sg-customers-possibly-exposed-after-data-breach",
+      "source": "Straits Times",
+      "region": "North America",
+      "published": "2026-12-18T11:50:00+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Shipping costs to stay elevated until Mideast conflict ends, Goldman Sachs says",
+      "url": "https://www.channelnewsasia.com/business/shipping-costs-stay-elevated-until-mideast-conflict-ends-goldman-sachs-says-6724776",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T11:37:49+08:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Cricket Australia 'very hopeful' the sport will make the cut for 2032 Games",
+      "url": "https://www.channelnewsasia.com/sport/cricket-australia-very-hopeful-sport-will-make-cut-2032-games-6724771",
+      "source": "Channel News Asia",
+      "region": "North America",
+      "published": "2026-12-18T11:37:18+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Bank of Japan hikes interest rates to 31-year high",
+      "url": "https://www.channelnewsasia.com/east-asia/bank-japan-hikes-interest-rates-31-year-high-6724716",
+      "source": "Channel News Asia",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T11:20:00+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Yen pares advance, Nikkei futures extend gains slightly after BOJ rate hike",
+      "url": "https://www.channelnewsasia.com/business/yen-pares-advance-nikkei-futures-extend-gains-slightly-after-boj-rate-hike-6724721",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T11:18:51+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Investors react to BOJ's decision to raise rates",
+      "url": "https://www.channelnewsasia.com/business/investors-react-bojs-decision-raise-rates-6724706",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T11:13:09+08:00",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "BOJ raises interest rates to 31-year high",
+      "url": "https://www.channelnewsasia.com/business/boj-raises-interest-rates-31-year-high-6724681",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T11:03:46+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "New signs on back of electric buses to alert motorists when stopping, doors opening, ramp in use",
+      "url": "https://www.straitstimes.com/singapore/transport/new-signs-on-back-of-buses-to-alert-motorists-when-bus-is-stopping-doors-opening-ramp-in-use",
+      "source": "Straits Times",
+      "region": "North America",
+      "published": "2026-12-18T11:00:00+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Elon Musk says SpaceX and he will donate incremental shares monthly",
+      "url": "https://www.channelnewsasia.com/business/elon-musk-says-spacex-and-he-will-donate-incremental-shares-monthly-6724626",
+      "source": "Channel News Asia",
+      "region": "North America",
+      "published": "2026-12-18T10:38:16+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "A father\u2019s anger, a family\u2019s fear \u2013 and the decision to seek help",
+      "url": "https://www.channelnewsasia.com/advertorial/fathers-anger-familys-fear-and-decision-seek-help-6644201",
+      "source": "Channel News Asia",
+      "region": "North America",
+      "published": "2026-12-18T10:10:26+08:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Rayson jumps 44% in Hong Kong debut after $128 million IPO",
+      "url": "https://www.channelnewsasia.com/business/rayson-hi-tech-hong-kong-ipo-6724586",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T10:09:00+08:00",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "\u2018AI Commons\u2019, economic integration among Singapore\u2019s priorities as ASEAN chair: PM Wong",
+      "url": "https://www.channelnewsasia.com/singapore/singapore-canada-ai-commons-lawrence-wong-6724516",
+      "source": "Channel News Asia",
+      "region": "North America",
+      "published": "2026-12-18T10:02:00+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Oil slips but Middle East tanker attacks reboot risk premium",
+      "url": "https://www.channelnewsasia.com/business/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-6724551",
+      "source": "Channel News Asia",
+      "region": "Middle East",
+      "published": "2026-12-18T09:58:11+08:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Gaming together could help families bond, spark conversations about online safety: Experts",
+      "url": "https://www.channelnewsasia.com/singapore/gaming-together-families-bond-online-safety-experts-6722626",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T09:52:48+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "The art of hosting: Your guide to cocktails, bar snacks and entertaining at home",
+      "url": "https://www.channelnewsasia.com/luxury/interactives/art-hosting-home-bar-cocktails-snacks-6721881",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T09:47:10+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "S\u2019pore, Canada keen to use tech and AI to improve public services, will share lessons",
+      "url": "https://www.straitstimes.com/singapore/politics/spore-canada-keen-to-use-tech-and-ai-to-improve-public-services-will-share-lessons",
+      "source": "Straits Times",
+      "region": "North America",
+      "published": "2026-12-18T09:41:54+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "James Taylor speaks for the first time about the 'shocking news' that fire destroyed his home",
+      "url": "https://www.channelnewsasia.com/lifestyle/entertainment/james-taylor-speaks-about-fire-destroyed-home-6724496",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T09:33:17+08:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "ED raids AAP leaders across Punjab; party cries political vendetta ahead of polls",
+      "url": "https://timesofindia.indiatimes.com/india/ed-raids-residences-of-several-aap-leaders-in-punjab-party-claims-political-vendetta-ahead-of-2027-polls/articleshow/136838891.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:31:04+05:30",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Making AI work takes more than technology",
+      "url": "https://www.channelnewsasia.com/brand-studio/making-ai-work-takes-more-technology-6719911",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T09:27:41+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Bus conductor denies senior citizen concession, court orders Rs 15k relief to passenger",
+      "url": "https://timesofindia.indiatimes.com/legal/news/69-year-old-passenger-denied-senior-citizen-concession-by-bus-conductor-charged-rs-70-extra-consumer-court-orders-state-bus-service-to-refund-money-pay-rs-10000-compensation-and-rs-5000-legal-costs-within-45-days/articleshow/136838779.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T09:25:34+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Pollard officially ends playing career: 'I could never have imagined'",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/kieron-pollard-officially-ends-playing-career-with-heartfelt-note-i-could-never-have-imagined/articleshow/136838697.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:23:50+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Watch: Suspected Houthi attack sets tanker ablaze off Djibouti; 2 Indians missing",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/watch-suspected-houthi-attack-sets-tanker-ablaze-off-djibouti-2-indians-missing/articleshow/136838715.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:16:18+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Bengal mine explosion LIVE updates: PM Modi holds meeting with top officials",
+      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-18-2026/article71829643.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:07:54+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "SC grants interim protection to journalists in SC/ST Act case lodged by Delhi Police",
+      "url": "https://www.thehindu.com/news/national/sc-grants-interim-protection-to-journalists-in-scst-act-case-lodged-by-delhi-police/article71828501.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:06:11+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "CNA Now: Key takeaways from Lutnick's Senate grilling over Nvidia scandal, and other news as it happens",
+      "url": "https://www.channelnewsasia.com/singapore/cna-now-dec-18-live-blog-6722766",
+      "source": "Channel News Asia",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:05:00+08:00",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Indian Coast Guard inducts second indigenous pollution control vessel \u2018Samudra Prachet\u2019",
+      "url": "https://www.thehindu.com/news/national/indian-coast-guard-inducts-second-indigenous-pollution-control-vessel-samudra-prachet/article71829738.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:03:49+05:30",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "'Victims entitled to truth': Gabbard turns on former boss Trump over Epstein files",
+      "url": "https://timesofindia.indiatimes.com/world/us/victims-entitled-to-truth-tulsi-gabbard-turns-on-former-boss-trump-over-release-of-epstein-files/articleshow/136838551.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:01:49+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Arizona man who cared for ill aunt loses home after court orders family to leave",
+      "url": "https://timesofindia.indiatimes.com/world/us/an-arizona-man-and-his-family-looked-after-his-ill-aunts-home-yard-and-pets-from-2015-he-says-she-promised-them-the-house-but-appeals-judges-have-now-upheld-an-order-requiring-them-to-leave/articleshow/136813411.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T09:01:00+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Washington rancher's son protects 406 acres after parents' 45-year farming journey",
+      "url": "https://timesofindia.indiatimes.com/world/us/a-washington-couple-moved-to-a-rural-valley-in-1981-to-start-a-ranch-with-just-seven-cows-and-two-calves-45-years-later-their-son-has-fulfilled-a-promise-to-his-parents-by-permanently-protecting-406-acres/articleshow/136816030.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:01:00+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Visually impaired Srinagar girl scores 475 in CBSE Class 10 without a scribe",
+      "url": "https://timesofindia.indiatimes.com/life-style/people/meet-zainab-bilal-the-visually-impaired-srinagar-girl-who-scored-475-out-of-500-in-cbse-class-10-she-wrote-her-examination-using-a-laptop-without-a-scribe-and-scored-100-in-computer-science/articleshow/136816852.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:01:00+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "'Stayed silent for alliance': NCP(SP) flays Rahul for 'insulting' Sharad Pawar",
+      "url": "https://timesofindia.indiatimes.com/india/we-remained-silent-for-alliance-ncpsp-hits-back-at-rahul-gandhi-over-deeply-insulting-remarks-against-sharad-pawar/articleshow/136838484.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T09:00:41+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Yen holds ground as BOJ delivers expected hike, dollar eyes best run since 2023",
+      "url": "https://www.channelnewsasia.com/business/yen-holds-ground-boj-delivers-expected-hike-dollar-eyes-best-run-2023-6724466",
+      "source": "Channel News Asia",
+      "region": "Global",
+      "published": "2026-12-18T08:56:27+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "\u2018Jal, Jangal, Zameen\u2019 enters the Chhattisgarh Assembly",
+      "url": "https://www.thehindu.com/news/national/chhattisgarh/jal-jangal-zameen-enters-the-chhattisgarh-assembly/article71826406.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T08:56:09+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Bengal coal mine explosion: PM Modi holds meeting with top officials",
+      "url": "https://www.thehindu.com/news/national/bengal-coal-mine-explosion-pm-modi-review-meeting-asansol-on-december-18-2026/article71829706.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T08:55:45+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Massive blast tears through building in Amritsar\u2019s Tarn Taran, 2 shops reduced to rubble",
+      "url": "https://timesofindia.indiatimes.com/city/amritsar/massive-blast-tears-through-building-in-amritsars-tarn-taran-2-shops-reduced-to-rubble/articleshow/136838392.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T08:53:18+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Zuckerberg replaces Larry Page as third-richest; two worries hurting Google stock",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/mark-zuckerberg-becomes-worlds-third-richest-person-replaces-larry-page-here-are-two-things-troubling-google-investors-and-hurting-companys-stock/articleshow/136838311.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T08:45:06+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Kanpur hospital attendant slaps 85-year-old ICU patient after she asks for water - video",
+      "url": "https://timesofindia.indiatimes.com/city/kanpur/85-year-old-kanpur-woman-asks-icu-attendant-for-water-in-private-hospital-gets-slapped-and-thrown-onto-bed-cctv-footage-captures-assault/articleshow/136838178.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T08:40:28+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Salar Jung Museum: A past of riches, a future of ideas",
+      "url": "https://www.thehindu.com/news/national/telangana/salar-jung-museum-a-past-of-riches-a-future-of-ideas/article71828643.ece",
+      "source": "The Hindu",
+      "region": "North America",
+      "published": "2026-12-18T08:36:26+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "5-star Bengaluru hotel charged Rs 354 for Rs 200 MRP water bottle; HC quashes case",
+      "url": "https://timesofindia.indiatimes.com/city/bengaluru/in-bengaluru-authorities-claimed-five-star-lalit-ashok-hotel-charged-rs-354-for-750ml-mineral-water-bottle-with-rs-200-mrp-3-years-later-karnataka-hc-quashes-proceedings-says-hotels-can-charge-above-printed-mrp/articleshow/136837788.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T08:32:29+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "No steps launched for Thiruvananthapuram zoo relocation: Minister O.J. Janeesh",
+      "url": "https://www.thehindu.com/news/national/kerala/no-steps-launched-for-thiruvananthapuram-zoo-relocation-minister-oj-janeesh/article71827065.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T08:28:16+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Three trade deals will propel economy to new heights, says PM Modi",
+      "url": "https://www.thehindu.com/news/national/three-trade-deals-will-propel-economy-to-new-heights-says-pm-modi/article71829675.ece",
+      "source": "The Hindu",
+      "region": "Europe",
+      "published": "2026-12-18T08:22:27+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Bengal mine tragedy: Unlisted miners, fresh blast fears deepen crisis; toll hits 36",
+      "url": "https://timesofindia.indiatimes.com/india/bengal-mine-disaster-unlisted-miners-secondary-blast-fears-delays-in-dna-testing-top-developments/articleshow/136837775.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T08:15:11+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "'Will take economy to new heights': PM Modi hails trade deals with EU, Canada &amp; US",
+      "url": "https://timesofindia.indiatimes.com/india/will-take-countrys-economy-to-new-heights-pm-modi-hails-trade-deals-with-eu-canada-us/articleshow/136837605.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T08:08:31+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Asansol coal mine blast and rescue: Day-by-day update",
+      "url": "https://www.thehindu.com/news/national/west-bengal/asansol-coal-mine-blast-death-toll-workers-trapped-rescue-operations-bengal/article71821337.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T08:06:10+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "PM Modi holds meeting on Bengal mine tragedy upon return from landmark 4-nation tour",
+      "url": "https://timesofindia.indiatimes.com/india/pm-modi-returns-to-delhi-after-4-nation-tour-inking-of-historic-us-eu-trade-deals-grand-welcome-cancelled-over-bengal-mine-tragedy/articleshow/136837396.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T07:53:03+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "US population growth hits record low amid Trump's immigration crackdown",
+      "url": "https://timesofindia.indiatimes.com/world/us/us-population-growth-hits-record-low-as-more-people-leave-than-enter-amid-trumps-immigration-crackdown/articleshow/136837332.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T07:52:48+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Drought, deluge, and deepening debts for Andhra\u2019s distressed farmers",
+      "url": "https://www.thehindu.com/news/national/andhra-pradesh/drought-deluge-and-deepening-debts-for-andhras-distressed-farmers/article71827321.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T07:47:56+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "No school for 7 years, then grind: How Rakshitta became India\u2019s new women\u2019s champion",
+      "url": "https://timesofindia.indiatimes.com/sports/chess/no-school-for-7-years-then-a-grind-how-rakshitta-ravi-became-indias-new-womens-chess-champion/articleshow/136836934.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T07:46:40+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Trapped in a Promise: With no clarity on AIIMS for Keralam, Kinalur landowners in a bind",
+      "url": "https://www.thehindu.com/news/national/kerala/trapped-in-a-promise-with-no-clarity-on-aiims-for-keralam-kinalur-landowners-in-a-bind/article71822728.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T07:44:30+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "'Prohibitory orders apply to all': CM on not allowing Mamata to visit Bengal mine site",
+      "url": "https://timesofindia.indiatimes.com/india/prohibitory-orders-apply-to-all-even-me-cm-suvendu-on-not-allowing-mamata-to-visit-bengal-mine-blast-site/articleshow/136837307.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T07:42:59+05:30",
+      "sentiment": "neutral"
+    },
+    {
+      "title": "Kirti Azad defends vote on delimitation-linked women\u2019s Act, questions Mahua Moitra\u2019s conduct",
+      "url": "https://www.thehindu.com/news/national/west-bengal/kirti-azad-defends-vote-on-delimitation-linked-womens-act-questions-mahua-moitras-conduct/article71829658.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T07:40:13+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Bengal builder ordered to refund couple after failing to construct bungalow in 4 years",
+      "url": "https://timesofindia.indiatimes.com/city/kolkata/a-west-bengal-couple-pays-rs-5-2-lakh-advance-for-a-rs-26-lakh-bungalow-in-2018-but-finds-no-construction-even-after-four-years-developer-ignores-refund-requests-and-legal-notice-consumer-panel-orders-repayment-with-9-interest-rs-50000-compensation/articleshow/136837257.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T07:39:56+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Madras HC warns of Presidential rule in Tamil Nadu over govt flouting court orders",
+      "url": "https://timesofindia.indiatimes.com/india/madras-hc-warns-of-presidential-rule-in-tamil-nadu-over-government-flouting-court-orders/articleshow/136837249.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T07:38:49+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "Cuba in US crosshairs: Pentagon readies plans for military op, regime change",
+      "url": "https://timesofindia.indiatimes.com/world/rest-of-world/cuba-in-us-crosshairs-pentagon-draws-up-plans-for-possible-military-operation-eyes-political-transition-report/articleshow/136837316.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T07:33:47+05:30",
+      "sentiment": "neutral"
+    },
+    {
       "title": "BTS Arirang Singapore concert: K-pop royalty and ARMYs bring finesse and fun to the National Stadium",
       "url": "https://www.channelnewsasia.com/lifestyle/entertainment/bts-arirang-singapore-concert-review-6723891",
       "source": "Channel News Asia",
       "region": "Asia-Pacific",
       "published": "2026-12-18T07:31:38+08:00",
       "sentiment": "positive"
+    },
+    {
+      "title": "Bengaluru\u2019s illegal OFCs: Wired for connection, tangled in chaos",
+      "url": "https://www.thehindu.com/news/national/karnataka/wired-for-connection-but-tangled-in-chaos/article71826881.ece",
+      "source": "The Hindu",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T07:27:12+05:30",
+      "sentiment": "negative"
     },
     {
       "title": "Endrick seeks Real Madrid exit as Mourinho praise fails to ease frustration",
@@ -500,11 +980,67 @@
       "sentiment": "neutral"
     },
     {
+      "title": "'Our Taiwan policy unchanged': US rejects China's 'inaccurate' account of Trump-Xi talks",
+      "url": "https://timesofindia.indiatimes.com/world/us/our-taiwan-policy-unchanged-us-rejects-chinas-inaccurate-account-of-trump-xi-talks/articleshow/136837091.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T07:20:32+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "'Who could beat that?' Trump backs Vance-Rubio ticket for 2028 US presidential race",
+      "url": "https://timesofindia.indiatimes.com/world/us/who-could-beat-that-trump-backs-vance-rubio-ticket-for-2028-us-presidential-race/articleshow/136837165.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T07:17:53+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "\u2018Insurmountable\u2019 debt, then suicide: Family sues Elon Musk, SpaceX over Grok\u2019s 'advice'",
+      "url": "https://timesofindia.indiatimes.com/world/us/insurmountable-debt-then-suicide-family-sues-elon-musk-spacex-over-groks-advice-to-father-of-two/articleshow/136837099.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T07:12:31+05:30",
+      "sentiment": "negative"
+    },
+    {
       "title": "Senate Democrats say Trump broadband access program unfairly favors SpaceX",
       "url": "https://www.channelnewsasia.com/business/senate-democrats-say-trump-broadband-access-program-unfairly-favors-spacex-6724326",
       "source": "Channel News Asia",
       "region": "Global",
       "published": "2026-12-18T07:12:18+08:00",
+      "sentiment": "positive"
+    },
+    {
+      "title": "'Let me bowl bodyline': Akhtar wants T20 cricket to give fast bowlers a fair chance",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/let-me-bowl-bodyline-shoaib-akhtar-wants-t20-cricket-to-give-fast-bowlers-a-fair-chance/articleshow/136836814.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T06:48:45+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Shoaib Akhtar makes humble plea to India, Kohli: 'As a Pakistani I'm saying this'",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/shoaib-akhtar-makes-humble-plea-to-india-virat-kohli-as-a-pakistani-im-saying-this/articleshow/136836744.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T06:38:04+05:30",
+      "sentiment": "positive"
+    },
+    {
+      "title": "Iran hits 8 oil tankers in 24 hours, highest daily toll since war began",
+      "url": "https://timesofindia.indiatimes.com/world/middle-east/iran-hits-8-oil-tankers-across-middle-east-in-24-hours-highest-daily-toll-since-war-began/articleshow/136836727.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T06:36:46+05:30",
+      "sentiment": "negative"
+    },
+    {
+      "title": "'This behaviour is unacceptable': Akhtar urges India, Pak youngsters to respect game",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/news/this-behaviour-is-unacceptable-shoaib-akhtar-urges-india-pakistan-youngsters-to-respect-the-game/articleshow/136836517.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T06:26:40+05:30",
       "sentiment": "positive"
     },
     {
@@ -556,6 +1092,14 @@
       "sentiment": "neutral"
     },
     {
+      "title": "'Bowled 15 overs at our camp': How MI assessed Pathirana before Rs 28 crore bid",
+      "url": "https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/bowled-15-overs-at-our-camp-how-mi-assessed-matheesha-pathirana-before-rs-28-crore-bid-at-ipl-auction/articleshow/136825472.cms",
+      "source": "Times of India",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T06:00:00+05:30",
+      "sentiment": "positive"
+    },
+    {
       "title": "Commentary: Modi\u2019s trade deals won\u2019t save India from China shock",
       "url": "https://www.channelnewsasia.com/commentary/india-modi-trade-deals-europe-us-canada-6722781",
       "source": "Channel News Asia",
@@ -586,6 +1130,14 @@
       "region": "Global",
       "published": "2026-12-18T05:23:55+08:00",
       "sentiment": "neutral"
+    },
+    {
+      "title": "Trump says he has 'nothing to hide' as US Congress overturns his Epstein files veto",
+      "url": "https://timesofindia.indiatimes.com/world/us/trump-says-he-has-nothing-to-hide-as-us-congress-overturns-his-epstein-files-veto/articleshow/136836051.cms",
+      "source": "Times of India",
+      "region": "North America",
+      "published": "2026-12-18T05:16:17+05:30",
+      "sentiment": "positive"
     },
     {
       "title": "Exploring Sydney, from its vibrant neighbourhoods to its iconic shores",
@@ -676,587 +1228,35 @@
       "sentiment": "positive"
     },
     {
-      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal",
-      "url": "https://www.channelnewsasia.com/world/commerce-secretary-lutnick-facing-bipartisan-anger-deflects-blame-nvidia-scandal-6723936",
-      "source": "Channel News Asia",
-      "region": "North America",
-      "published": "2026-12-18T03:39:22+08:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "RIL, ONGC Videsh join hands for oil project in Venezuela",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/ril-ongc-videsh-join-hands-for-oil-project-in-venezuela/articleshow/136833460.cms",
-      "source": "Times of India",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T03:15:42+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Anti-doping bill among 6 listed for winter session",
-      "url": "https://timesofindia.indiatimes.com/india/anti-doping-bill-among-6-listed-for-winter-session/articleshow/136833044.cms",
-      "source": "Times of India",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T02:51:38+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "2 Indian sailors missing after attack on vessel off Djibouti coast",
-      "url": "https://timesofindia.indiatimes.com/india/2-indian-sailors-missing-after-attack-on-vessel-off-djibouti-coast/articleshow/136833045.cms",
-      "source": "Times of India",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T02:45:17+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Supreme Court stays Karnataka high court relief to Vijay Mallya",
-      "url": "https://timesofindia.indiatimes.com/india/supreme-court-stays-karnataka-high-court-relief-to-vijay-mallya/articleshow/136833046.cms",
-      "source": "Times of India",
-      "region": "North America",
-      "published": "2026-12-18T02:42:35+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Supreme Court asks Bengal govt to reassess Abhishek threat perception",
-      "url": "https://timesofindia.indiatimes.com/india/supreme-court-asks-bengal-govt-to-reassess-abhishek-threat-perception/articleshow/136833047.cms",
-      "source": "Times of India",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T02:39:22+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "BJP netas counter Rahul, say LK Adavni slide began after Jinnah remark",
-      "url": "https://timesofindia.indiatimes.com/india/bjp-netas-counter-rahul-say-lk-adavni-slide-began-after-jinnah-remark/articleshow/136833041.cms",
-      "source": "Times of India",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T02:35:46+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "In extraordinary act of defiance, Republican Congress moves quickly to override Trump Epstein veto",
-      "url": "https://www.channelnewsasia.com/world/in-extraordinary-act-defiance-republican-congress-moves-quickly-override-trump-epstein-veto-6723771",
-      "source": "Channel News Asia",
-      "region": "North America",
-      "published": "2026-12-18T02:35:00+08:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Woman held in Baku over Rohtak dhaba gang killings, hunt now on for gangster-BF Rathi",
-      "url": "https://timesofindia.indiatimes.com/india/woman-held-in-baku-over-rohtak-dhaba-gang-killings-hunt-now-on-for-gangster-bf-rathi/articleshow/136833042.cms",
-      "source": "Times of India",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T02:32:09+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Supreme Court lets off 10 for murder of 2 who reaped their crop",
-      "url": "https://timesofindia.indiatimes.com/india/supreme-court-lets-off-10-for-murder-of-2-who-reaped-their-crop/articleshow/136833043.cms",
-      "source": "Times of India",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T02:27:04+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "NBA plans first-ever games in Doha",
-      "url": "https://www.channelnewsasia.com/sport/nba-plans-first-ever-games-in-doha-6723896",
-      "source": "Channel News Asia",
-      "region": "Global",
-      "published": "2026-12-18T02:23:51+08:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Microsoft 365 Copilot quarterly subscriber growth slows sharply, The Information reports",
-      "url": "https://www.channelnewsasia.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-reports-6723876",
-      "source": "Channel News Asia",
-      "region": "Global",
-      "published": "2026-12-18T02:23:25+08:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "AT&T pays $59 million to settle state lawsuits over data breaches",
-      "url": "https://www.channelnewsasia.com/business/att-pays-59-million-settle-state-lawsuits-over-data-breaches-6723881",
-      "source": "Channel News Asia",
-      "region": "Global",
-      "published": "2026-12-18T02:21:38+08:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Anthropic offers scientists up to $100 million in grants to test biology 'conjectures'",
-      "url": "https://www.channelnewsasia.com/business/anthropic-offers-scientists-up-100-million-in-grants-test-biology-conjectures-6723886",
-      "source": "Channel News Asia",
-      "region": "Global",
-      "published": "2026-12-18T02:20:36+08:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Only 30% exports to face 17% additional US tariff: Comm secretary",
-      "url": "https://timesofindia.indiatimes.com/business/india-business/only-30-exports-to-face-17-additional-us-tariff-comm-secretary-rajesh-agrawal/articleshow/136833048.cms",
-      "source": "Times of India",
-      "region": "North America",
-      "published": "2026-12-18T02:20:05+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Hayes dismisses 'ridiculous' questions about US World Cup roster ahead of January camp",
-      "url": "https://www.channelnewsasia.com/sport/hayes-dismisses-ridiculous-questions-about-us-world-cup-roster-ahead-january-camp-6723871",
-      "source": "Channel News Asia",
-      "region": "North America",
-      "published": "2026-12-18T02:17:44+08:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Bengal mine explosion HIGHLIGHTS: Officials say 18 more bodies recovered, death toll rises to 36",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T02:13:19+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Delhi High Court directs removal of encroachments from Zone \u2018O\u2019 along Yamuna river",
-      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-high-court-directs-removal-of-encroachments-from-zone-o-along-yamuna-river/article71827731.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T02:07:22+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Anthropic rolls out dictation tool for desktop, expands language support",
-      "url": "https://www.channelnewsasia.com/business/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-6723851",
-      "source": "Channel News Asia",
-      "region": "Global",
-      "published": "2026-12-18T02:00:38+08:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "London judge pledges quick decision on Radiant World freezing order",
-      "url": "https://www.channelnewsasia.com/business/london-judge-pledges-quick-decision-radiant-world-freezing-order-6723846",
-      "source": "Channel News Asia",
+      "title": "Extra counter-terror resources could not have prevented Bondi attack, antisemitism inquiry says",
+      "url": "https://www.bbc.co.uk/news/articles/cqdj11emnmpno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
       "region": "Europe",
-      "published": "2026-12-18T01:57:35+08:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Exclusive-Kazakhstan's Lavrentyev Group considered Raiffeisen Russia buy, document shows",
-      "url": "https://www.channelnewsasia.com/business/exclusive-kazakhstans-lavrentyev-group-considered-raiffeisen-russia-buy-document-shows-6723831",
-      "source": "Channel News Asia",
-      "region": "North America",
-      "published": "2026-12-18T01:48:40+08:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Faith and enlightenment: KIFF 2026 introduces a new category to screen four spiritual films",
-      "url": "https://www.thehindu.com/news/cities/kolkata/faith-and-enlightenment-kiff-2026-introduces-a-new-category-to-screen-four-spiritual-films/article71827796.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T01:47:47+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Amit Shah to visit Ayodhya\u2019s Ram Temple on December 23, inaugurate martyrs\u2019 memorial",
-      "url": "https://www.thehindu.com/news/national/amit-shah-to-visit-ayodhyas-ram-temple-on-december-23-inaugurate-martyrs-memorial/article71827801.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T01:41:49+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Congress spars with Kargil seminary as BJP councillors attend \u2018united hill council\u2019 meet",
-      "url": "https://www.thehindu.com/news/national/ladakh/congress-spars-with-kargil-seminary-as-bjp-councillors-attend-united-hill-council-meet/article71827887.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T01:39:55+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Exclusive-US State Dept takes systems offline after 'potential security incident,' internal memo shows",
-      "url": "https://www.channelnewsasia.com/business/exclusive-us-state-dept-takes-systems-offline-after-potential-security-incident-internal-memo-shows-6723776",
-      "source": "Channel News Asia",
-      "region": "North America",
-      "published": "2026-12-18T01:32:15+08:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Rahul Gandhi slams Madhya Pradesh government over women being made to sit-ups",
-      "url": "https://www.thehindu.com/news/national/madhya-pradesh/rahul-gandhi-slams-madhya-pradesh-government-over-women-being-made-to-sit-ups/article71827900.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T01:30:34+05:30",
+      "published": "2026-12-18T04:02:30+00:00",
       "sentiment": "negative"
     },
     {
-      "title": "Zelenskyy meets PM, flags Russia blocking India's proposal; EU seeks role in war end",
-      "url": "https://timesofindia.indiatimes.com/india/zelenskyy-meets-pm-accuses-russia-of-blocking-indias-proposal-eu-stresses-indias-role-in-ending-war/articleshow/136832644.cms",
-      "source": "Times of India",
-      "region": "Europe",
-      "published": "2026-12-18T01:24:48+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Delhi SIR: Excluded electors get more time to seek inclusion; no door-to-door visits by BLOs in the extended window",
-      "url": "https://www.thehindu.com/news/cities/Delhi/delhi-sir-excluded-electors-get-more-time-to-seek-inclusion-no-door-to-door-visits-by-blos-in-the-extended-window/article71828064.ece",
-      "source": "The Hindu",
-      "region": "North America",
-      "published": "2026-12-18T01:15:02+05:30",
+      "title": "Coles urges Christmas grocery shopping be done by Monday amid fears over already stretched supply lines",
+      "url": "https://www.theguardian.com/business/2026/dec/18/coles-urges-christmas-grocery-shopping-by-monday-stretched-supply-lines-woolworths-cyber-attacks",
+      "source": "The Guardian",
+      "region": "Asia-Pacific",
+      "published": "2026-12-18T04:02:24+00:00",
       "sentiment": "negative"
     },
     {
-      "title": "Bengal mine explosion LIVE: Officials say 18 more bodies recovered, death toll rises to 36",
-      "url": "https://www.thehindu.com/news/national/west-bengal/west-bengal-coal-mine-explosion-asansol-blast-rescue-operations-rising-death-toll-live-updates-december-17-2026/article71825419.ece",
-      "source": "The Hindu",
+      "title": "China Lithium Futures Jump as Falling Stockpiles Improve Outlook",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-18/china-lithium-futures-jump-as-falling-stockpiles-improve-outlook",
+      "source": "Bloomberg",
       "region": "Asia-Pacific",
-      "published": "2026-12-18T01:09:15+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Seven arrested in Odisha-to-Hyderabad marijuana supply network",
-      "url": "https://www.thehindu.com/news/national/telangana/seven-arrested-in-odisha-to-hyderabad-marijuana-supply-network/article71828085.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T01:08:29+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Tribe hits fifty on test debut after whirlwind England call-up",
-      "url": "https://www.channelnewsasia.com/sport/tribe-hits-fifty-test-debut-after-whirlwind-england-call-up-6723721",
-      "source": "Channel News Asia",
-      "region": "Europe",
-      "published": "2026-12-18T01:08:05+08:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Brennan eyes fairytale Tour start with yellow jersey on home roads",
-      "url": "https://www.channelnewsasia.com/sport/brennan-eyes-fairytale-tour-start-yellow-jersey-home-roads-6723726",
-      "source": "Channel News Asia",
-      "region": "Global",
-      "published": "2026-12-18T01:06:56+08:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "US appeals court overturns $525 million patent verdict against Amazon",
-      "url": "https://www.channelnewsasia.com/business/us-appeals-court-overturns-525-million-patent-verdict-against-amazon-6723716",
-      "source": "Channel News Asia",
-      "region": "North America",
-      "published": "2026-12-18T01:05:49+08:00",
+      "published": "2026-12-18T04:01:59+00:00",
       "sentiment": "positive"
     },
     {
-      "title": "Ducati replace retired Marquez with Trackhouse rider Fernandez",
-      "url": "https://www.channelnewsasia.com/sport/ducati-replace-retired-marquez-trackhouse-rider-fernandez-6723731",
-      "source": "Channel News Asia",
-      "region": "North America",
-      "published": "2026-12-18T01:04:48+08:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Flamengo's Jorginho handed four-month doping ban, source says",
-      "url": "https://www.channelnewsasia.com/sport/flamengos-jorginho-handed-four-month-doping-ban-source-says-6723696",
-      "source": "Channel News Asia",
-      "region": "Global",
-      "published": "2026-12-18T01:00:20+08:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "UK judge awards granddaughter her late father's share of grandmother's estate",
-      "url": "https://timesofindia.indiatimes.com/world/uk/a-british-grandmother-left-her-remaining-estate-to-her-two-sons-in-1994-but-one-died-before-her-a-judge-has-ruled-that-his-daughter-inherits-his-share-and-removed-her-uncle-as-executor-of-the-estate/articleshow/136788866.cms",
-      "source": "Times of India",
-      "region": "Europe",
-      "published": "2026-12-18T01:00:00+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Utah couple donates $10 million for care and research, names post after grandson",
-      "url": "https://timesofindia.indiatimes.com/world/us/a-utah-couple-whose-five-year-old-grandson-is-receiving-care-for-a-rare-heart-and-lung-condition-have-given-10-million-to-support-specialist-care-and-research-choosing-to-name-the-new-post-after-him/articleshow/136816458.cms",
-      "source": "Times of India",
+      "title": "China\u2019s coming AI-powered smart rifle could cut sniper training from a decade to days",
+      "url": "https://www.scmp.com/news/china/military/article/3378558/chinas-coming-ai-powered-smart-rifle-could-cut-sniper-training-decade-days",
+      "source": "South China Morning Post",
       "region": "Asia-Pacific",
-      "published": "2026-12-18T01:00:00+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Why some shoppers plan every purchase while others rely on impulse buying",
-      "url": "https://timesofindia.indiatimes.com/life-style/people/psychology-says-people-who-shop-with-a-list-and-those-who-buy-things-spontaneously-may-approach-money-differently-why-some-carefully-compare-prices-and-plan-purchases-while-others-rely-on-impulse-and-immediate-preferences/articleshow/136812205.cms",
-      "source": "Times of India",
-      "region": "North America",
-      "published": "2026-12-18T01:00:00+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Painter discovers 122-year-old message in a bottle at an Australian lighthouse",
-      "url": "https://timesofindia.indiatimes.com/world/australia/a-painter-removing-rust-from-one-of-australias-lighthouse-discovers-a-122-year-old-message-in-a-bottle-a-letter-hidden-in-1903-reveals-its-maritime-past/articleshow/136818635.cms",
-      "source": "Times of India",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T01:00:00+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Latvia appoint Probierz as manager",
-      "url": "https://www.channelnewsasia.com/sport/latvia-appoint-probierz-manager-6723656",
-      "source": "Channel News Asia",
-      "region": "Global",
-      "published": "2026-12-18T00:57:29+08:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "AIADMK members move Madras High Court questioning Palaniswami\u2019s actions",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/aiadmk-members-move-madras-high-court-questioning-palaniswamis-actions/article71827387.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:53:42+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "NISHAD party ends protest after assurance from U.P. government",
-      "url": "https://www.thehindu.com/news/national/uttar-pradesh/nishad-party-ends-protest-after-assurance-from-up-government/article71828107.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:53:15+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Tourism is a growth engine for State economy, says Andhra Pradesh CM Naidu",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-cm-naidu-calls-tourism-a-growth-engine-for-state-economy/article71828317.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:53:02+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Complete land acquisition for industries soon, Minister Bharath tells Kurnool officials",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/complete-land-acquisition-for-industries-soon-minister-bharath-tells-kurnool-officials/article71827298.ece",
-      "source": "The Hindu",
-      "region": "North America",
-      "published": "2026-12-18T00:51:07+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "150 retired TTD employees felicitated on Pensioners\u2019 Day",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/150-retired-ttd-employees-felicitated-on-pensioners-day/article71827760.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:49:29+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Union government to conduct safety audit of all coal mines says Coal Minister G. Kishan Reddy",
-      "url": "https://www.thehindu.com/news/national/west-bengal/union-government-to-conduct-safety-audit-of-all-coal-mines-says-coal-minister-g-kishan-reddy/article71828212.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:42:38+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Micron deepens US chipmaking push with $25 billion New York investment",
-      "url": "https://www.channelnewsasia.com/business/micron-deepens-us-chipmaking-push-25-billion-new-york-investment-6723616",
-      "source": "Channel News Asia",
-      "region": "North America",
-      "published": "2026-12-18T00:37:35+08:00",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "US House votes overwhelmingly to approve Chinese car ban",
-      "url": "https://www.channelnewsasia.com/business/us-house-votes-overwhelmingly-approve-chinese-car-ban-6723621",
-      "source": "Channel News Asia",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:37:24+08:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Kakani to go on fast over release water from Somasila Reservoir for farmers",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/kakani-to-go-on-fast-over-release-water-from-somasila-reservoir-for-farmers/article71827698.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:36:37+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Sugar supplies to remain tight in 2027-28 too, Govt urges industry for max import",
-      "url": "https://timesofindia.indiatimes.com/india/sugar-supplies-to-remain-tight-in-2027-28-too-govt-urges-industry-for-max-import/articleshow/136831901.cms",
-      "source": "Times of India",
-      "region": "North America",
-      "published": "2026-12-18T00:35:57+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Mumbai Police prohibit drones, paragliders and kites ahead of Amit Shah\u2019s visit",
-      "url": "https://www.thehindu.com/news/cities/mumbai/mumbai-police-prohibit-drones-paragliders-and-kites-ahead-of-amit-shahs-visit/article71828272.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:35:23+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "\u2018BioMicroFrontiers 2026\u2019  begins at SPMVV, Tirupati",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/biomicrofrontiers-2026-begins-at-spmvv-tirupati/article71827810.ece",
-      "source": "The Hindu",
-      "region": "North America",
-      "published": "2026-12-18T00:34:35+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Ongole Govt. Medical College records 98.29% pass rate in second-year MBBS exams",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/ongole-govt-medical-college-records-9829-pass-rate-in-second-year-mbbs-exams/article71827449.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:32:09+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Vikrama Simhapuri University to help strengthen skill development in Government Polytechnic Colleges",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/vikrama-simhapuri-university-to-help-strengthen-skill-development-in-government-polytechnic-colleges/article71827308.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:30:49+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Bombay High Court pulls up BMC for offering sweeper\u2019s post to pharmacy graduate",
-      "url": "https://www.thehindu.com/news/cities/mumbai/bombay-high-court-pulls-up-bmc-for-offering-sweepers-post-to-pharmacy-graduate/article71828438.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:30:25+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Andhra Pradesh pensioners seek welfare corporation, demand restoration of OPS",
-      "url": "https://www.thehindu.com/news/national/andhra-pradesh/andhra-pradesh-pensioners-seek-welfare-corporation-demand-restoration-of-ops/article71827395.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:28:53+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Former Minister T.R.B. Rajaa moves Madras HC against discontinuance of Parandur greenfield airport project",
-      "url": "https://www.thehindu.com/news/national/tamil-nadu/former-minister-trb-rajaa-moves-madras-hc-against-discontinuance-of-parandur-greenfield-airport-project/article71828019.ece",
-      "source": "The Hindu",
-      "region": "North America",
-      "published": "2026-12-18T00:27:26+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "District officials visit Nipah Quarantine Centre in Karimnagar, review facilities",
-      "url": "https://www.thehindu.com/news/national/telangana/district-officials-visit-nipah-quarantine-centre-in-karimnagar-review-facilities/article71828219.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:26:08+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Mylapore Fine Arts Club\u2019s 75th annual art festival commences",
-      "url": "https://www.thehindu.com/news/cities/chennai/mylapore-fine-arts-clubs-75th-annual-art-festival-commences/article71828246.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:21:42+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Police have no role in fertility clinic cases under ART Act: BRS",
-      "url": "https://www.thehindu.com/news/national/telangana/police-have-no-role-in-fertility-clinic-cases-under-art-act-brs/article71828277.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:21:10+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "KTR may not be directly involved, but past business links are fact: Health Minister",
-      "url": "https://www.thehindu.com/news/national/telangana/ktr-may-not-be-directly-involved-but-past-business-links-are-fact-health-minister/article71828472.ece",
-      "source": "The Hindu",
-      "region": "North America",
-      "published": "2026-12-18T00:18:39+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Bharat Kalachar awards 2026 presented",
-      "url": "https://www.thehindu.com/news/cities/chennai/bharat-kalachar-awards-2026-presented/article71828341.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:18:27+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Congress to hold Jan Sabhas in over 10,500 blocks on Foundation Day",
-      "url": "https://www.thehindu.com/news/national/congress-to-hold-jan-sabhas-in-over-10500-blocks-on-foundation-day/article71827899.ece",
-      "source": "The Hindu",
-      "region": "North America",
-      "published": "2026-12-18T00:17:42+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Two-day special session of Karnataka legislature to be held from December 21",
-      "url": "https://www.thehindu.com/news/national/karnataka/two-day-special-session-of-karnataka-legislature-to-be-held-from-december-21/article71828240.ece",
-      "source": "The Hindu",
-      "region": "North America",
-      "published": "2026-12-18T00:13:23+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "BSF foils infiltration bid along Punjab border; one intruder shot dead",
-      "url": "https://www.thehindu.com/news/national/india-pakistan-border-ferozepur-infiltration-bid-border-security-force/article71826394.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:11:36+05:30",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Nagaland police chief\u2019s WhatsApp account hacked, scammer seeks money from his contacts",
-      "url": "https://www.thehindu.com/news/national/nagaland-police-chiefs-whatsapp-account-hacked-scammer-seeks-money-from-his-contacts/article71828300.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-18T00:06:33+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Adani in talks with IndiGo co-founder Gangwal over airline venture, sources say",
-      "url": "https://www.thehindu.com/business/adani-in-talks-with-indigo-co-founder-gangwal-over-airline-venture-sources-say/article71828554.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-17T23:53:22+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Pallium India to hosts Christmas and New Year celebrations",
-      "url": "https://www.thehindu.com/news/national/kerala/pallium-india-to-hosts-christmas-and-new-year-celebrations/article71827535.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-17T23:45:31+05:30",
-      "sentiment": "neutral"
-    },
-    {
-      "title": "Congress overrides Trump\u2019s veto of Epstein files bill",
-      "url": "https://rt-english.com/news/650298-trump-epstein-files-veto/?utm_source=rss&utm_medium=rss&utm_campaign=RSS",
-      "source": "RT News",
-      "region": "North America",
-      "published": "2026-12-17T23:44:33+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Water entering underground petrol storage tank in Vijayawada was accidental, say Dealers\u2019 Association",
-      "url": "https://www.thehindu.com/news/cities/Vijayawada/water-entering-underground-petrol-storage-tank-in-vijayawada-was-accidental-say-dealers-association/article71828122.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-17T23:42:42+05:30",
-      "sentiment": "positive"
-    },
-    {
-      "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-      "url": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
-      "source": "CNBC",
-      "region": "Asia-Pacific",
-      "published": "2026-12-17T23:38:20+00:00",
-      "sentiment": "positive"
-    },
-    {
-      "title": "US Commerce chief Howard Lutnick denies criticism over Nvidia scandal",
-      "url": "https://www.dw.com/en/us-commerce-chief-howard-lutnick-denies-criticism-over-nvidia-scandal/a-80260301?maca=en-rss-en-all-1573-xml-mrss",
-      "source": "Deutsche Welle",
-      "region": "North America",
-      "published": "2026-12-17T23:36:00+00:00",
-      "sentiment": "negative"
-    },
-    {
-      "title": "Pinarayi flays State move to hold a fresh feasibility study for West Coast waterway",
-      "url": "https://www.thehindu.com/news/national/kerala/pinarayi-flays-state-move-to-hold-a-fresh-feasibility-study-for-west-coast-waterway/article71827394.ece",
-      "source": "The Hindu",
-      "region": "Asia-Pacific",
-      "published": "2026-12-17T23:35:17+05:30",
+      "published": "2026-12-18T04:00:42+00:00",
       "sentiment": "positive"
     }
   ]
